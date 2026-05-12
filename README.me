@@ -1,0 +1,26 @@
+# Credit Card Fraud Detection Pipeline 
+## Handling Extreme Imbalance with SMOTE & Cost-Sensitive Learning
+
+## Project Overview
+This project addresses the challenge of identifying fraudulent credit card transactions in a highly unbalanced dataset (0.17% fraud). I built a machine learning pipeline that prioritizes catching thieves over simply achieving high accuracy.
+
+## The Data Science Approach
+*  **Data Scrambling (PCA):The dataset uses V1-V28 principal components to protect user privacy.
+*  **Addressing Imbalance (SMOTE):Used Synthetic Minority Over-sampling to balance the classes, ensuring the model "sees" enough fraud to learn patterns.
+*  **Algorithm:Random Forest Classifier with `class_weight='balanced'`.
+*  **Threshold Tuning:Moved beyond the default 0.5 threshold to optimize for "Recall" (catching fraud).
+
+##  Key Results
+
+Frauddetection_project/image.png
+
+*  **Precision-Recall Curve:Achieved an AUPRC of 0.8393 
+*  **Financial Impact:Tuned the model to minimize the total cost of missed fraud vs. false alarms.
+
+## How to Use
+1. **Clone the repo:`git clone https://github.com/yourusername/project-name.git`
+2. **Install dependencies:** `pip install -r requirements.txt`
+3. **Run the pipeline:`python main.py`
+
+
+## Created by Batemi Stuart 
